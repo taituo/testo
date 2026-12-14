@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 465.0" role="img" aria-label="Sites connect out. Nothing connects in."><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">SITES CONNECT OUT. NOTHING CONNECTS IN.</text><rect x="30.0" y="70.0" width="890.0" height="130.0" fill="#231b52" stroke="#6c5eb5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="50.0" y="97.5" font-size="22" fill="#e0d96b" text-anchor="start" font-family="VT323, monospace">CENTRAL CONTROL PLANE</text>
+<rect x="56.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="50.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="185.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API + DB</text>
+<text x="185.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">runs, gates, matrix</text>
+<rect x="346.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="340.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Temporal</text>
+<text x="475.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">namespace per product</text>
+<rect x="636.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="630.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="765.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Result tools</text>
+<text x="765.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">ReportPortal, Langfuse</text>
+<path d="M 133.8 310.0 V 250.0 H 816.2 V 310.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 361.2 310.0 V 250.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 588.8 310.0 V 250.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 250.0 V 202.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="490.0" y="232.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">outbound only · mTLS · poll tasks, upload results</text>
+<rect x="36.0" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="30.0" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="133.8" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Main cluster</text>
+<text x="133.8" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Jobs, node pools</text>
+<text x="133.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">results direct</text>
+<rect x="263.5" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="257.5" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="361.2" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Lab cluster</text>
+<text x="361.2" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">K3s near its SUT</text>
+<text x="361.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">direct or buffered</text>
+<rect x="491.0" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="485.0" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="588.8" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Edge site</text>
+<text x="588.8" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">one Linux box</text>
+<text x="588.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">buffer, upload later</text>
+<rect x="718.5" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="712.5" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="816.2" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Hardware lab</text>
+<text x="816.2" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">devices attached</text>
+<text x="816.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">buffer, upload later</text>
+<text x="475.0" y="440.0" font-size="17" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">each site runs its own worker and tests what it can reach</text></svg>

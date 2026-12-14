@@ -68,7 +68,8 @@
   .hint span{color:var(--dim)}
   /* pictures */
   figure{margin:34px 0 0}
-  figure .frame{background:#fff;padding:14px;border:4px solid var(--black);box-shadow:10px 10px 0 var(--black)}
+  figure .frame{background:#0b0820;padding:10px;border:4px solid var(--lblue);box-shadow:10px 10px 0 var(--black)}
+  figure svg{width:100%;height:auto;display:block}
   figure img{width:100%;display:block}
   figcaption{font-family:VT323,monospace;font-size:22px;color:var(--dim);margin-top:14px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
@@ -159,7 +160,81 @@
 <section id="how"><div class="wrap">
   <h2>How it works</h2>
   <p class="lead">Every event flows into one Temporal workflow. It fans out Kubernetes Jobs per runner and collects the results into a single row.</p>
-  <figure><div class="frame"><img src="img/architecture.png" alt="Architecture: repos and callers trigger the Testo API, Temporal fans out Kubernetes Jobs, results flow through ReportPortal, Prometheus and Langfuse into the version matrix"></div>
+  <figure><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 850.0" role="img" aria-label="Every result flows back to one matrix"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">EVERY RESULT FLOWS BACK TO ONE MATRIX</text><path d="M 170.0 140.0 V 165.0 H 475.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 780.0 140.0 V 165.0 H 475.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 140.0 V 187.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 260.0 V 307.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 380.0 V 427.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 148.8 540.0 V 585.0 H 257.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 366.2 540.0 V 585.0 H 257.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 257.5 585.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 583.8 540.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 812.5 540.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 257.5 680.0 V 705.0 H 812.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 583.8 680.0 V 705.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 812.5 680.0 V 705.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 705.0 V 727.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 262.5 775.0 H 15.0 V 105.0 H 27.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="36.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="170.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Internal repos</text>
+<text x="170.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">GitLab, Gitea, Gerrit</text>
+<rect x="341.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="335.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">External repos</text>
+<text x="475.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">GitHub, GitLab SaaS</text>
+<rect x="646.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="640.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="780.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">UI, CLI, agents</text>
+<text x="780.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Kiro, Claude Code, people</text>
+<text x="187.5" y="158.8" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">events: webhook or poll</text>
+<rect x="268.5" y="196.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="190.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="220.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API</text>
+<text x="475.0" y="240.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">run registry, VCS adapters, gates</text>
+<text x="490.0" y="290.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">start run</text>
+<rect x="268.5" y="316.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="310.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Temporal</text>
+<text x="475.0" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">TestRun + Triage, one run_id</text>
+<text x="490.0" y="410.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">one Job per runner and shard</text>
+<rect x="30.0" y="430.0" width="890.0" height="130.0" fill="#231b52" stroke="#6c5eb5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="50.0" y="457.5" font-size="22" fill="#e0d96b" text-anchor="start" font-family="VT323, monospace">KUBERNETES JOBS, ONE NAMESPACE PER PRODUCT</text>
+<rect x="56.0" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="50.0" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="148.8" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Robot</text>
+<text x="148.8" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">existing suites</text>
+<rect x="273.5" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="267.5" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="366.2" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">pytest</text>
+<text x="366.2" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">new + testmon</text>
+<rect x="491.0" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="485.0" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="583.8" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Locust</text>
+<text x="583.8" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">master + workers</text>
+<rect x="708.5" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="702.5" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="801.2" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Agentic</text>
+<text x="801.2" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">pytest + OTel</text>
+<rect x="163.5" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="157.5" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="257.5" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">ReportPortal</text>
+<text x="257.5" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">functional</text>
+<rect x="489.8" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="483.8" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="583.8" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Prometheus</text>
+<text x="583.8" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">load metrics</text>
+<rect x="718.5" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="712.5" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="812.5" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Langfuse</text>
+<text x="812.5" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">traces, evals</text>
+<text x="490.0" y="722.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">summaries collected by Temporal</text>
+<text x="30.0" y="765.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">verdict back to the commit</text>
+<rect x="268.5" y="736.0" width="425.0" height="90.0" fill="#000000"/>
+<rect x="262.5" y="730.0" width="425.0" height="90.0" fill="#e0d96b" stroke="#e0d96b" stroke-width="2"/>
+<text x="475.0" y="760.0" font-size="22" fill="#0b0820" text-anchor="middle" font-family="VT323, monospace">Testo DB + version matrix</text>
+<text x="475.0" y="780.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">runs, parts, findings</text>
+<text x="475.0" y="800.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">version, how tested, verdict</text></svg></div>
     <figcaption>&gt; Architecture: from commit to verdict</figcaption></figure>
   <ol class="steps">
     <li><b>Trigger.</b> A webhook, poller, schedule, person or agent starts a run. The workflow ID is the run_id, so a duplicate trigger is rejected.</li>
@@ -169,7 +244,7 @@
   </ol>
 </div></section>
 
-<section id="workflows"><div class="wrap two">
+<section id="workflows"><div class="wrap">
   <div>
     <h2>Built on Temporal, done right</h2>
     <p class="lead">A thin parent workflow, with child workflows only where they earn it: per site, per lifecycle, or to split a large fan-out.</p>
@@ -180,7 +255,83 @@
       <li><b>Safe deploys.</b> Worker Versioning plus replay tests in CI.</li>
     </ol>
   </div>
-  <figure style="margin-top:0"><div class="frame"><img src="img/workflows.png" alt="Workflow tree: TestRun parent with PrepareEnv, RunPart, LoadTest and Triage children; Discover with five children"></div>
+  <figure><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 700.0" role="img" aria-label="A thin parent fans out to children"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">A THIN PARENT FANS OUT TO CHILDREN</text><path d="M 167.5 140.0 V 165.0 H 782.5 V 140.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 140.0 V 187.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 260.0 V 295.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 133.8 295.0 H 816.2" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 133.8 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 361.2 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 588.8 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 816.2 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 550.0 V 575.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 110.0 575.0 H 840.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 110.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 292.5 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 657.5 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 840.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="36.0" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="167.5" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">ProductWatcher</text>
+<text x="167.5" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">entity, continue-as-new</text>
+<rect x="343.5" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="337.5" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API</text>
+<text x="475.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">webhooks, UI, agents</text>
+<rect x="651.0" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="645.0" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="782.5" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Nightly Schedule</text>
+<text x="782.5" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">full regression</text>
+<text x="490.0" y="182.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">start · workflow ID = run_id</text>
+<rect x="268.5" y="196.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="190.0" width="425.0" height="70.0" fill="#e0d96b" stroke="#e0d96b" stroke-width="2"/>
+<text x="475.0" y="220.0" font-size="22" fill="#0b0820" text-anchor="middle" font-family="VT323, monospace">TestRun (parent)</text>
+<text x="475.0" y="240.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">select, fan out, collect, gate</text>
+<rect x="36.0" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="30.0" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="133.8" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">PrepareEnv</text>
+<text x="133.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">site queue</text>
+<text x="133.8" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">memoized by hash</text>
+<rect x="263.5" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="257.5" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="361.2" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">RunPart x N</text>
+<text x="361.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">site queue</text>
+<text x="361.2" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">one per shard</text>
+<rect x="491.0" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="485.0" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="588.8" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">LoadTest</text>
+<text x="588.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">load node pool</text>
+<text x="588.8" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Locust + metrics</text>
+<rect x="718.5" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="712.5" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="816.2" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Triage</text>
+<text x="816.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">outlives the run</text>
+<text x="816.2" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">waits for approval</text>
+<text x="30.0" y="470.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">separate tree, same rules</text>
+<rect x="268.5" y="486.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="480.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="510.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Discover</text>
+<text x="475.0" y="530.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">system model, per version</text>
+<rect x="36.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="110.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Contracts</text>
+<text x="110.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">OpenAPI diff</text>
+<rect x="218.5" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="212.5" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="292.5" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">CrawlUI</text>
+<text x="292.5" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Playwright</text>
+<rect x="401.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="395.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">MapTraces</text>
+<text x="475.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">OTel traces</text>
+<rect x="583.5" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="577.5" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="657.5" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">BuildModel</text>
+<text x="657.5" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">merge map</text>
+<rect x="766.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="760.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="840.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Propose</text>
+<text x="840.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">tests as a PR</text></svg></div>
     <figcaption>&gt; The workflow tree</figcaption></figure>
 </div></section>
 
@@ -217,9 +368,7 @@
   </div>
 </div></section>
 
-<section id="edge"><div class="wrap two">
-  <figure style="margin-top:0"><div class="frame"><img src="img/edge.png" alt="Scaled topology: central control plane, with main cluster, lab cluster, edge site and hardware lab connecting outbound only"></div>
-    <figcaption>&gt; Big system plus edge sites</figcaption></figure>
+<section id="edge"><div class="wrap">
   <div>
     <h2>From cluster to edge</h2>
     <p class="lead">One control plane, any number of sites. Each site runs its own worker and connects outbound only, over mTLS.</p>
@@ -229,6 +378,47 @@
       <li><b>Secure by default:</b> OIDC roles per product, default-deny network policies, sandboxed fork PRs, load-test target allowlists.</li>
     </ol>
   </div>
+  <figure><div class="frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 465.0" role="img" aria-label="Sites connect out. Nothing connects in."><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">SITES CONNECT OUT. NOTHING CONNECTS IN.</text><rect x="30.0" y="70.0" width="890.0" height="130.0" fill="#231b52" stroke="#6c5eb5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="50.0" y="97.5" font-size="22" fill="#e0d96b" text-anchor="start" font-family="VT323, monospace">CENTRAL CONTROL PLANE</text>
+<rect x="56.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="50.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="185.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API + DB</text>
+<text x="185.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">runs, gates, matrix</text>
+<rect x="346.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="340.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Temporal</text>
+<text x="475.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">namespace per product</text>
+<rect x="636.0" y="116.0" width="270.0" height="70.0" fill="#000000"/>
+<rect x="630.0" y="110.0" width="270.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="765.0" y="140.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Result tools</text>
+<text x="765.0" y="160.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">ReportPortal, Langfuse</text>
+<path d="M 133.8 310.0 V 250.0 H 816.2 V 310.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 361.2 310.0 V 250.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 588.8 310.0 V 250.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 250.0 V 202.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="490.0" y="232.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">outbound only · mTLS · poll tasks, upload results</text>
+<rect x="36.0" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="30.0" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="133.8" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Main cluster</text>
+<text x="133.8" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Jobs, node pools</text>
+<text x="133.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">results direct</text>
+<rect x="263.5" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="257.5" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="361.2" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Lab cluster</text>
+<text x="361.2" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">K3s near its SUT</text>
+<text x="361.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">direct or buffered</text>
+<rect x="491.0" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="485.0" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="588.8" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Edge site</text>
+<text x="588.8" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">one Linux box</text>
+<text x="588.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">buffer, upload later</text>
+<rect x="718.5" y="316.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="712.5" y="310.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="816.2" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Hardware lab</text>
+<text x="816.2" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">devices attached</text>
+<text x="816.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">buffer, upload later</text>
+<text x="475.0" y="440.0" font-size="17" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">each site runs its own worker and tests what it can reach</text></svg></div>
+    <figcaption>&gt; Big system plus edge sites</figcaption></figure>
 </div></section>
 
 <section id="stack"><div class="wrap">

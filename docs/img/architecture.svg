@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 850.0" role="img" aria-label="Every result flows back to one matrix"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">EVERY RESULT FLOWS BACK TO ONE MATRIX</text><path d="M 170.0 140.0 V 165.0 H 475.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 780.0 140.0 V 165.0 H 475.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 140.0 V 187.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 260.0 V 307.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 380.0 V 427.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 148.8 540.0 V 585.0 H 257.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 366.2 540.0 V 585.0 H 257.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 257.5 585.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 583.8 540.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 812.5 540.0 V 607.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 257.5 680.0 V 705.0 H 812.5" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 583.8 680.0 V 705.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 812.5 680.0 V 705.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 705.0 V 727.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 262.5 775.0 H 15.0 V 105.0 H 27.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="36.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="170.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Internal repos</text>
+<text x="170.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">GitLab, Gitea, Gerrit</text>
+<rect x="341.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="335.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">External repos</text>
+<text x="475.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">GitHub, GitLab SaaS</text>
+<rect x="646.0" y="76.0" width="280.0" height="70.0" fill="#000000"/>
+<rect x="640.0" y="70.0" width="280.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="780.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">UI, CLI, agents</text>
+<text x="780.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Kiro, Claude Code, people</text>
+<text x="187.5" y="158.8" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">events: webhook or poll</text>
+<rect x="268.5" y="196.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="190.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="220.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API</text>
+<text x="475.0" y="240.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">run registry, VCS adapters, gates</text>
+<text x="490.0" y="290.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">start run</text>
+<rect x="268.5" y="316.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="310.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="340.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Temporal</text>
+<text x="475.0" y="360.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">TestRun + Triage, one run_id</text>
+<text x="490.0" y="410.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">one Job per runner and shard</text>
+<rect x="30.0" y="430.0" width="890.0" height="130.0" fill="#231b52" stroke="#6c5eb5" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="50.0" y="457.5" font-size="22" fill="#e0d96b" text-anchor="start" font-family="VT323, monospace">KUBERNETES JOBS, ONE NAMESPACE PER PRODUCT</text>
+<rect x="56.0" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="50.0" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="148.8" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Robot</text>
+<text x="148.8" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">existing suites</text>
+<rect x="273.5" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="267.5" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="366.2" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">pytest</text>
+<text x="366.2" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">new + testmon</text>
+<rect x="491.0" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="485.0" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="583.8" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Locust</text>
+<text x="583.8" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">master + workers</text>
+<rect x="708.5" y="476.0" width="197.5" height="70.0" fill="#000000"/>
+<rect x="702.5" y="470.0" width="197.5" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="801.2" y="500.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Agentic</text>
+<text x="801.2" y="520.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">pytest + OTel</text>
+<rect x="163.5" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="157.5" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="257.5" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">ReportPortal</text>
+<text x="257.5" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">functional</text>
+<rect x="489.8" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="483.8" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="583.8" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Prometheus</text>
+<text x="583.8" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">load metrics</text>
+<rect x="718.5" y="616.0" width="200.0" height="70.0" fill="#000000"/>
+<rect x="712.5" y="610.0" width="200.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="812.5" y="640.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Langfuse</text>
+<text x="812.5" y="660.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">traces, evals</text>
+<text x="490.0" y="722.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">summaries collected by Temporal</text>
+<text x="30.0" y="765.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">verdict back to the commit</text>
+<rect x="268.5" y="736.0" width="425.0" height="90.0" fill="#000000"/>
+<rect x="262.5" y="730.0" width="425.0" height="90.0" fill="#e0d96b" stroke="#e0d96b" stroke-width="2"/>
+<text x="475.0" y="760.0" font-size="22" fill="#0b0820" text-anchor="middle" font-family="VT323, monospace">Testo DB + version matrix</text>
+<text x="475.0" y="780.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">runs, parts, findings</text>
+<text x="475.0" y="800.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">version, how tested, verdict</text></svg>

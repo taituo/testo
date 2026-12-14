@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950.0 700.0" role="img" aria-label="A thin parent fans out to children"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0d96b"/></marker></defs><rect width="100%" height="100%" fill="#0b0820"/><text x="30.0" y="42.5" font-size="26" fill="#ffffff" text-anchor="start" font-family="VT323, monospace">A THIN PARENT FANS OUT TO CHILDREN</text><path d="M 167.5 140.0 V 165.0 H 782.5 V 140.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 475.0 140.0 V 187.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 260.0 V 295.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 133.8 295.0 H 816.2" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 133.8 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 361.2 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 588.8 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 816.2 295.0 V 327.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 550.0 V 575.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 110.0 575.0 H 840.0" fill="none" stroke="#6c5eb5" stroke-width="2.5"/>
+<path d="M 110.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 292.5 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 475.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 657.5 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M 840.0 575.0 V 597.5" fill="none" stroke="#6c5eb5" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="36.0" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="167.5" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">ProductWatcher</text>
+<text x="167.5" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">entity, continue-as-new</text>
+<rect x="343.5" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="337.5" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Testo API</text>
+<text x="475.0" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">webhooks, UI, agents</text>
+<rect x="651.0" y="76.0" width="275.0" height="70.0" fill="#000000"/>
+<rect x="645.0" y="70.0" width="275.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="782.5" y="100.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Nightly Schedule</text>
+<text x="782.5" y="120.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">full regression</text>
+<text x="490.0" y="182.5" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">start · workflow ID = run_id</text>
+<rect x="268.5" y="196.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="190.0" width="425.0" height="70.0" fill="#e0d96b" stroke="#e0d96b" stroke-width="2"/>
+<text x="475.0" y="220.0" font-size="22" fill="#0b0820" text-anchor="middle" font-family="VT323, monospace">TestRun (parent)</text>
+<text x="475.0" y="240.0" font-size="18" fill="#2a2440" text-anchor="middle" font-family="VT323, monospace">select, fan out, collect, gate</text>
+<rect x="36.0" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="30.0" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="133.8" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">PrepareEnv</text>
+<text x="133.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">site queue</text>
+<text x="133.8" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">memoized by hash</text>
+<rect x="263.5" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="257.5" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="361.2" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">RunPart x N</text>
+<text x="361.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">site queue</text>
+<text x="361.2" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">one per shard</text>
+<rect x="491.0" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="485.0" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="588.8" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">LoadTest</text>
+<text x="588.8" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">load node pool</text>
+<text x="588.8" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Locust + metrics</text>
+<rect x="718.5" y="336.0" width="207.5" height="90.0" fill="#000000"/>
+<rect x="712.5" y="330.0" width="207.5" height="90.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="816.2" y="360.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Triage</text>
+<text x="816.2" y="380.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">outlives the run</text>
+<text x="816.2" y="400.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">waits for approval</text>
+<text x="30.0" y="470.0" font-size="17" fill="#b9b2ec" text-anchor="start" font-family="VT323, monospace">separate tree, same rules</text>
+<rect x="268.5" y="486.0" width="425.0" height="70.0" fill="#000000"/>
+<rect x="262.5" y="480.0" width="425.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="510.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Discover</text>
+<text x="475.0" y="530.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">system model, per version</text>
+<rect x="36.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="30.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="110.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Contracts</text>
+<text x="110.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">OpenAPI diff</text>
+<rect x="218.5" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="212.5" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="292.5" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">CrawlUI</text>
+<text x="292.5" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">Playwright</text>
+<rect x="401.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="395.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="475.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">MapTraces</text>
+<text x="475.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">OTel traces</text>
+<rect x="583.5" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="577.5" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="657.5" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">BuildModel</text>
+<text x="657.5" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">merge map</text>
+<rect x="766.0" y="606.0" width="160.0" height="70.0" fill="#000000"/>
+<rect x="760.0" y="600.0" width="160.0" height="70.0" fill="#1b1540" stroke="#6c5eb5" stroke-width="2"/>
+<text x="840.0" y="630.0" font-size="22" fill="#ffffff" text-anchor="middle" font-family="VT323, monospace">Propose</text>
+<text x="840.0" y="650.0" font-size="18" fill="#b9b2ec" text-anchor="middle" font-family="VT323, monospace">tests as a PR</text></svg>
