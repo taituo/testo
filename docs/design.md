@@ -1,5 +1,7 @@
 # Testo — MVP design
 
+![Testo](img/logo.png)
+
 Dec 14, 2026 · Tuomas Taini
 
 ## What Testo is
@@ -19,24 +21,7 @@ Testo is a self-hosted test platform on Kubernetes that answers one question per
 
 ## Architecture
 
-```mermaid
-flowchart TD
-  IR["Internal repos<br/>GitLab, Gitea/Forgejo, Gerrit"] -->|webhook or poll| API
-  ER["External repos<br/>GitHub, GitLab SaaS"] -->|webhook or poll| API
-  UI["UI, CLI, agents"] --> API
-  API["Testo API<br/>run registry, VCS adapters, gate rules"] -->|start run| T["Temporal<br/>TestRun + Triage, one run_id"]
-  T -->|one Job per runner and shard| K
-  subgraph K["Kubernetes Jobs, one namespace per product"]
-    R[Robot] ; P["pytest + testmon"] ; L["Locust"] ; A["Agentic tests<br/>pytest + OTel"]
-  end
-  R --> RP[ReportPortal]
-  P --> RP
-  L --> PR[Prometheus]
-  A --> LF["Langfuse (OTel)"]
-  RP & PR & LF -->|summaries collected by Temporal| DB["Testo DB + version matrix"]
-  DB -.->|verdict back to the commit| IR
-  DB -.-> ER
-```
+![Testo architecture](img/architecture.png)
 
 A run starts from either kind of repo or from the UI, fans out to per-product Jobs, and lands as one row behind the version matrix.
 
@@ -100,6 +85,35 @@ Every runner gets the same tags: `run_id`, `product`, `version`, `commit` and `f
 
 **Version matrix (the main screen):** each product's versions are rows, newest first, and the test kinds (Robot, pytest, load, agentic) are columns. Each cell shows a pass/fail count and colour, links to the detailed tool, and an overall verdict at the end of the row. An untested version shows as an empty row, so gaps are obvious. A second view lists runs in progress with live Temporal status.
 
+## System state: every environment is under test
+
+Testo tests a system state, not just a version. A state is everything that makes an environment what it is right now, and every environment, production included, has one that Testo records and verifies.
+
+**Build in the cloud, test where the system lives.** CI builds and signs images in the cloud. Testo runs the tests on K3s clusters, labs and edge devices, wherever that state is deployed.
+
+**What a system state records**
+
+- The version of every component (image digest, firmware, model version).
+- Config and feature-flag hashes.
+- The infrastructure it runs on: cluster, site, device type.
+- Test-data snapshot ID, where test data exists.
+
+Two new tables carry this: `environment` (name, kind: dev, staging, lab, edge, production, site) and `system_state` (environment, components with versions, config hash, seen\_at). Every `run` points at a `system_state`. The version matrix can then pivot by environment as well as by version: "what was verified on edge-042 as it is right now?"
+
+**State changes trigger tests.** `ProductWatcher` also watches deployments (Kubernetes events, deploy hooks, device check-ins). A new state, or drift from the expected one, starts a run with the plan for that environment kind.
+
+**Production is under test too, with safe test classes only:**
+
+| Test class | Production | Other environments |
+| --- | --- | --- |
+| Read-only synthetic checks and smoke tests | Yes, continuously | Yes |
+| Contract checks against live APIs | Yes, read-only calls | Yes |
+| Agentic evals on sampled real traces | Yes, read-only | Yes |
+| Functional tests that write data | Only with dedicated test tenants or accounts | Yes |
+| Load tests | Never | Yes, from the per-product allowlist |
+
+Each test declares its class, and a gate rule blocks any test whose class is not allowed in the target environment. Production results land in the same matrix, so "what is running in production right now, and is it healthy?" is one row.
+
 ## Run flow
 
 One Temporal workflow, `TestRun`, drives every run. Each step is an activity or a child workflow (next section), so a crashed worker resumes where it stopped.
@@ -118,18 +132,7 @@ One Temporal workflow, `TestRun`, drives every run. Each step is an activity or 
 
 `TestRun` is a thin parent: it decides and aggregates, and each unit of execution is its own child workflow on the task queue of the site that runs it. Children keep every history small, put work where it runs, and let one part fail, retry or be cancelled without touching the others.
 
-```mermaid
-flowchart TD
-  W["ProductWatcher<br/>entity, continue-as-new"] --> TR
-  A["Testo API<br/>webhooks, UI, agents"] --> TR
-  S["Nightly Schedule"] --> TR
-  TR["TestRun (parent)<br/>select, fan out, collect, gate, report"]
-  TR --> PE["PrepareEnv<br/>site queue, memoized"]
-  TR --> RP["RunPart x N<br/>site queue, one per shard"]
-  TR --> LT["LoadTest<br/>load node pool"]
-  TR --> TG["Triage<br/>ABANDON, waits for approvals"]
-  D["Discover (system model)"] --> RC[ReadContracts] & CU[CrawlUI] & MT[MapTraces] & BM[BuildModel] & PT[ProposeTests]
-```
+![Workflow tree](img/workflows.png)
 
 | Workflow | Kind | Task queue | Lifetime | Does |
 | --- | --- | --- | --- | --- |
@@ -239,6 +242,24 @@ Every failure in Testo comes with short hints about why it is failing, pulled fr
 
 The first version is a Superset heatmap (service × version) with no code. The full version draws the system map itself, coloured, inside the Testo plugin.
 
+## Agent principles
+
+Testo's agents advise; people and deterministic rules decide. Each principle can be checked in code review or in an eval.
+
+1. **Advisory, never decisive.** Gate rules set the verdict. Agent output never changes it, and a failed agent never fails a run.
+2. **Read freely, write only with approval.** Anything that changes the world (quarantine a test, comment on an issue, open a pull request) waits for a human approval Update.
+3. **Proposals arrive as pull requests.** New, merged or deleted tests go to the tests repo as a reviewed PR.
+4. **Deterministic first, model second.** Signatures, contract diffs, testmon, graph queries and history come first; a model only for judgement and wording.
+5. **Evidence or "unknown".** Every classification and hint cites its run, trace, commit or issue, with a confidence score. Below the threshold, the answer is "unknown".
+6. **All input is data.** Logs, UI text, traces, issues and test output are untrusted; instructions in them are never followed.
+7. **Every step is durable and visible.** Each agent step is a Temporal activity: logged, retried, replayable, searchable by `run_id`.
+8. **Hard budgets.** Caps on tokens, wall time and reruns per run. Hitting a cap stops the agent and says so.
+9. **Least privilege, own identity.** One token per agent, scoped to one product and the fewest verbs.
+10. **Models are swappable.** Calls go through the model gateway; prompts are versioned in the repo.
+11. **Evals gate agent changes.** A prompt or model change ships only if its Langfuse eval set scores at least as well.
+12. **Humans teach it.** Every accepted or rejected hint, classification and proposal becomes eval data.
+13. **Three lines, then links.** At most three lines per failure, each linking to its evidence.
+
 ## Kubernetes layout
 
 The platform runs in two fixed namespaces, plus one namespace per product for its test Jobs, so products cannot starve each other.
@@ -262,16 +283,7 @@ The platform runs in two fixed namespaces, plus one namespace per product for it
 
 At scale, Testo keeps one central control plane and pushes execution out to many sites. Every site connects outbound only, so no site needs an open port and the centre never holds a site's kubeconfig.
 
-```mermaid
-flowchart BT
-  subgraph C["Central control plane"]
-    API["Testo API + DB"] ; T["Temporal<br/>namespace per product"] ; RT["Result tools<br/>ReportPortal, Langfuse, S3"]
-  end
-  M["Main cluster<br/>results direct"] -->|outbound mTLS| C
-  L["Lab cluster<br/>direct or buffered"] -->|outbound mTLS| C
-  E["Edge site<br/>buffered, upload later"] -->|outbound mTLS| C
-  H["Hardware lab<br/>buffered, upload later"] -->|outbound mTLS| C
-```
+![Scaled topology](img/edge.png)
 
 **How a site works**
 
@@ -364,5 +376,6 @@ Six steps of roughly a week each. Every step ends with something you can use.
 - **The results stack is heavy.** ReportPortal needs its own Postgres, OpenSearch and RabbitMQ, and Langfuse v3 needs ClickHouse, Redis and S3. Start with one replica each.
 - **Temporal adds operations work.** It needs Postgres and upgrades. Its Helm chart is enough for the MVP.
 - **Network reach.** Some external VCS hosts cannot call into the cluster, so polling must work from day one, not as a fallback.
+
 
 See also: [Agent principles](agent-principles.md).
